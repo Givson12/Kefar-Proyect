@@ -1,0 +1,134 @@
+:root {
+    --azul: #1F2F4A;
+    --dorado: #F2C94C;
+    --blanco: #ffffff;
+    --gris: #f4f4f4;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background: var(--gris);
+}
+
+/* HERO */
+.hero {
+    background: var(--azul);
+    color: var(--blanco);
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.logo {
+    max-width: 160px;
+    margin-bottom: 20px;
+}
+
+.btn-primary {
+    display: inline-block;
+    margin-top: 20px;
+    background: var(--dorado);
+    color: var(--azul);
+    padding: 12px 30px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* CARRUSEL */
+.carousel-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.carousel {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 20px;
+    overflow: hidden;
+    width: 80%;
+}
+
+.card {
+    background: white;
+    min-width: 280px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+.card img {
+    width: 100%;
+    display: block;
+    border-radius: 8px 8px 0 0;
+}
+
+.card h3, .card p {
+    padding: 10px;
+}
+
+.carousel-btn {
+    font-size: 2rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* BUSCADOR */
+.search-map-section {
+    padding: 60px 20px;
+    text-align: center;
+    background: white;
+}
+
+#locationSelect {
+    padding: 12px;
+    margin-bottom: 20px;
+    min-width: 250px;
+}
+
+#map {
+    height: 400px;
+    max-width: 900px;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.results {
+    max-width: 900px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* REDES */
+.social-section {
+    background: var(--azul);
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+.social-links a {
+    color: var(--dorado);
+    margin: 0 10px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #162236;
+    color: white;
+}
